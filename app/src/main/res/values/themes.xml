@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.MRSAndroid" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
